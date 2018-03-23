@@ -1,0 +1,23 @@
+{
+
+  "manifest_version": 2,
+  "name": "Disemvoweler",
+  "version": "0.5",
+
+  "description": "Quickly disemvowel any selection of text, and tweak the result to fit your preferences!",
+
+  "developer": {
+    "name": "Raquel Gameiro",
+    "url": "https://github.com/RaquelGameiro"
+  },
+
+  "browser_action": {
+    "default_title": "Disemvoweler",
+    "default_popup": "PopUp/disemvoweler.html"
+  },
+
+  "permissions": [
+    "clipboardWrite"
+  ]
+
+}

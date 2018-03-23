@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <title>Disemvoweler</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="../accent_maps.js"></script>
+  <script src="popup_actions.js"></script>
+
+</head>
+
+<body>
+
+  <h1 class="header">Disemvoweler</h1>
+  <div class="dropdown">
+    <input id="button-options" class="header button-dropdown" type="button" value="Options" />
+    <div id="dropdown-options" class="dropdown-content hidden">
+      <input id="option-consider-vowel-y" type="checkbox" />
+      <label for="option-consider-vowel-y">Consider "Y" a vowel?</label>
+      <br />
+      <input id="option-remove-spaces" type="checkbox" />
+      <label for="option-remove-spaces">Remove blank spaces?</label>
+      <br />
+      <br />
+      <div class="dropdown">
+        <a id="button-open-dropdown-letter-casing">Resulting letter casing</a>
+        <div id="dropdown-letter-casing" class="dropdown-content hidden">
+          <a id="option-letter-casing-keep">Option 0 Placeholder</a>
+          <a id="option-letter-casing-upper">Option 1 Placeholder</a>
+          <a id="option-letter-casing-lower">Option 2 Placeholder</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br />
+  <br />
+
+  <div class="separator"></div>
+  <br />
+
+  <textarea id="input-user" placeholder="Type anything here!"></textarea>
+  <br />
+  <input id="button-disemvowel" type="button" value="Disemvowel!" />
+
+  <br />
+  <br />
+
+  <div id="output-group" class="hidden">
+
+    <div class="separator"></div>
+    <br />
+
+    <textarea readonly id="output-no-vowels" placeholder="(Disemvoweled text comes here)"></textarea>
+    <br />
+    <input id="button-copy-output-no-vowels" type="button" value="Copy disemvoweled text" />
+
+    <br />
+
+    <textarea readonly id="output-removed-vowels" placeholder="(Removed vowels come here)"></textarea>
+    <br />
+    <input id="button-copy-output-removed-vowels" type="button" value="Copy removed vowels" />
+
+  </div>
+
+</body>
+
+</html>

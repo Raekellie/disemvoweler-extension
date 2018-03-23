@@ -1,0 +1,132 @@
+html, body {
+  font-size: 12pt;
+  display: block;
+  background: white;
+  width: 350px;
+  font-family: sans-serif;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+div.separator {
+  border-top: 1px solid #d9d9d9;
+  height: 1px;
+  width: 100%;
+}
+
+h1 {
+  font-size: 16pt;
+  font-weight: 400;
+  color: black;
+}
+
+.hidden {
+  display: none;
+}
+
+.show {
+  display: inline-block;
+}
+
+textarea, input {
+  box-sizing: border-box;
+  padding: 4px;
+}
+
+/* Header and Options button (in the header) */
+
+.header {
+  display: inline;
+  box-sizing: border-box;
+  vertical-align: top;
+  margin: auto;
+}
+
+#button-options {
+  width: 37%;
+  float: right;
+}
+
+textarea {
+  resize: vertical;
+  width: 100%;
+  border: 1px dashed #999999;
+  background: white;
+  color: black;
+}
+
+input[type="button"] {
+  background: white;
+  color: black;
+  width: 100%;
+  border: 2px solid #999999;
+  transition-duration: 0.1s;
+  cursor: pointer;
+}
+
+input:hover[type="button"] {
+  background: #999999;
+  color: white;
+  transition-duration: 0.4s;
+}
+
+input:active[type="button"] {
+  background: #666666;
+  color: white;
+  border: 2px solid #666666;
+  transition-duration: 0.1s;
+}
+
+/* Dropdowns */
+
+/* The container <div> - needed to position the dropdown content */
+
+.dropdown {
+  position: relative;
+  display: inline;
+  width: 100%;
+}
+
+/* Dropdown Content (Hidden by Default) */
+
+.dropdown-content {
+  position: relative;
+  background-color: #e6e6e6;
+  padding: 10px;
+  min-width: 120px;
+  box-shadow: -6px 6px 4px -2px rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+
+.dropdown-content a {
+  color: black;
+  text-decoration: none;
+  display: block;
+  padding: 6px;
+}
+
+/* Change color of dropdown links on hover */
+
+.dropdown-content a:hover {
+  background-color: #999999;
+  cursor: pointer;
+}
+
+.dropdown-content a:active {
+  background-color: #666666;
+  cursor: pointer;
+}
+
+/* Checkbox styling */
+
+input[type="checkbox"] {
+  width: 20px;
+  position: relative;
+}
+
+label {
+  margin: auto;
+  height: auto;
+}
