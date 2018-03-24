@@ -155,7 +155,7 @@ function toggleDropdown(dropdownElementId) {
 // variable in anywhere else than here
 const VOWELS = [
   'a', 'A', 'e', 'E', 'i', 'I', 'o', 'O', 'u', 'U'
-].concat(VOWELS_ACCENT_MAP);
+].concat(VOWELS_ACCENTS_MAP);
 
 const VOWELS_WITH_Y = [
   'y', 'Y'
