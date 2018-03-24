@@ -5,6 +5,7 @@
   "version": "0.5",
 
   "description": "Quickly disemvowel any selection of text, and tweak the result to fit your preferences!",
+  "homepage_url": "https://github.com/RaquelGameiro/disemvoweler-extension",
 
   "developer": {
     "name": "Raquel Gameiro",
