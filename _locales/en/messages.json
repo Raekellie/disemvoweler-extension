@@ -1,1 +1,63 @@
-{}
+{
+  "extension_name": {
+    "message": "Disemvoweler",
+    "description": "Name of the extension."
+  },
+
+  "extension_description": {
+    "message": "Quickly disemvowel any selection of text, and tweak the result to fit your preferences!",
+    "description": "Description of the extension."
+  },
+  "button_options": {
+    "message": "Options",
+    "description": "Options button."
+  },
+  "checkbox_option_consider_vowel_y": {
+    "message": "Consider \"Y\" a vowel?",
+    "description": "Option to choose if the letter \"Y\" should be considered a vowel."
+  },
+  "checkbox_option_remove_spaces": {
+    "message": "Remove blank spaces?",
+    "description": "Option to choose if blank spaces should be removed from the disemvoweled string."
+  },
+  "button_change_letter_casing": {
+    "message": "Resulting letter casing: ",
+    "description": "Button that displays options regarding the letter casing of the disemvoweled string."
+  },
+  "option_letter_casing_keep": {
+    "message": "(Don't change)",
+    "description": "Don't change the letter casing in the disemvoweled string."
+  },
+  "option_letter_casing_lower": {
+    "message": "Lower case",
+    "description": "Make the disemvoweled string all lower case."
+  },
+  "option_letter_casing_upper": {
+    "message": "Upper case",
+    "description": "Make the disemvoweled string all upper case."
+  },
+  "button_disemvowel": {
+    "message": "Disemvowel!",
+    "description": "Disemvowel the user input."
+  },
+  "input_user_placeholder": {
+    "message": "Type anything here!",
+    "description": "Placeholder text for the user input area."
+  },
+  "output_no_vowels_placeholder": {
+    "message": "(Disemvoweled text goes here)",
+    "description": "Placeholder text for the output area, where the disemvoweled string goes."
+  },
+  "output_removed_vowels_placeholder": {
+    "message": "(Removed vowels go here)",
+    "description": "Placeholder text for the output area, where the disemvoweled string goes."
+  },
+  "button_copy_output_disemvoweled_text": {
+    "message": "Copy disemvoweled text",
+    "description": "Button that copies the disemvoweled text."
+  },
+  "button_copy_output_removed_vowels": {
+    "message": "Copy removed vowels",
+    "description": "Button that copies the vowels that were removed from the user input to originate the disemvoweled string."
+  }
+}
