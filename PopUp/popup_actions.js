@@ -130,16 +130,14 @@ function selectLetterCasing(value) {
 
 
 function copyValueFromElement(element) {
-  // In this function it is assumed the programmer isn't a dumbass, so he
-  // passed an element with a value
+
   element.select();
   document.execCommand("copy");
+
 }
 
 function toggleDropdown(dropdownElementId) {
-  // Like all other functions, here it's hoped that the programmer isn't dumb,
-  // so he knows what "dropdownElement" element means, and doesn't pass an
-  // element that is far from being related with a dropdown
+
   document.getElementById(dropdownElementId).classList.toggle("hidden");
 
   // If it's the options dropdown being toggled, toggle off it's children too
@@ -148,6 +146,7 @@ function toggleDropdown(dropdownElementId) {
   if (dropdownElementId === "dropdown-options") {
     dropdown_letter_casing.classList.add("hidden");
   }
+
 }
 
 
@@ -163,8 +162,6 @@ const VOWELS_WITH_Y = [
 
 
 function disemvowel(string_to_disemvowel) {
-  // In this function it is assumed the the programmer isn't a dumbass.
-  // This means that it's expecting that a string will be passed as an argument, and not something else...
 
   // Object that will be returned containing the disemvoweled generated from the string_to_disemvowel argument and removed_vowels, containing the vowels removed from string_to_disemvowel.
   // Variable name? I don't have better names for a variable like this.
@@ -172,6 +169,7 @@ function disemvowel(string_to_disemvowel) {
     disemvoweled_string: "",
     removed_vowels: "",
   }
+
   // Instead of checking everytime in the for loop if Y should be considered a vowel,
   // check it one time before looping and store in a variable.
   let vowels_to_consider;
@@ -205,4 +203,5 @@ function disemvowel(string_to_disemvowel) {
   // Fix nullbyte problems and trim string
   output_obj.disemvoweled_string = output_obj.disemvoweled_string.replace(/\0/g, "").trim();
   return output_obj;
+
 }
