@@ -3,11 +3,11 @@
 A simple extension that allows the user to quicly disemvowel any given
 string.
 
-# What does "disemvowel" mean?
+## What does "disemvowel" mean?
 
 If you still didn't get it, it essentially means "remove vowels".
 
-# License
+## License
 
 This project is licensed under the MIT License, with a copy of it being
 included in the project.
@@ -20,8 +20,7 @@ and decided to make it an extension, because:
 	1. Why the heck not?
 	2. I was bored.
 
-(those links refer to reddit.com. Just append them to the URL if you
-don't know what reddit is)
+(those links refer to reddit.com. Just append them to the the reddit URL if you don't know what reddit is)
 
 ## Why did I make this open source, if the core idea sucks?
 
@@ -50,8 +49,8 @@ As long as you help everyone learn and make this extension better, contribute!
 
 ## Planned changes
 
-  1. Localise the extension;
-  2. Add a way to disemvowel the entire page the user's on;
+  1. ~~Localise the extension;~~ (English and Portuguese done)
+  2. Add a way to disemvowel the entire page the user's on; (probably not going to be possible)
   3. Re-style the PopUp (at this state it could be better);
 	4. Make an icon for it.
 
