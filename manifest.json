@@ -1,10 +1,11 @@
 {
 
   "manifest_version": 2,
-  "name": "Disemvoweler",
-  "version": "0.5",
+  "name": "__MSG_extension_name__",
+  "version": "0.7",
 
-  "description": "Quickly disemvowel any selection of text, and tweak the result to fit your preferences!",
+  "description": "__MSG_extension_description__",
+
   "homepage_url": "https://github.com/RaquelGameiro/disemvoweler-extension",
 
   "default_locale": "en",
