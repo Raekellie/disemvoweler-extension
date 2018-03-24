@@ -1,2 +1,63 @@
 {
+  "extension_name": {
+    "message": "Destruidor de vogais",
+    "description": "Nome da extensão."
+  },
+
+  "extension_description": {
+    "message": "Remove as vogais de qualquer texto rapidamente, e persolize o resultado como quiser!",
+    "description": "Descrição da extensão"
+  },
+  "button_options": {
+    "message": "Opções",
+    "description": "Botão de opções."
+  },
+  "checkbox_option_consider_vowel_y": {
+    "message": "Considerar a letra \"Y\" uma vogal?",
+    "description": "Se a letra \"Y\" deve ser considerada uma vogal."
+  },
+  "checkbox_option_remove_spaces": {
+    "message": "Remover espaços?",
+    "description": "Se os espaços devem ser removidos."
+  },
+  "button_change_letter_casing": {
+    "message": "Maiúsculas ou minúsculas? ",
+    "description": "Botão para mostrar opções acerca do texto sem vogais: se as letras devem ser todas maiúsculas, minúsculas ou não serem modificadas."
+  },
+  "option_letter_casing_keep": {
+    "message": "(Não alterar)",
+    "description": "Não alterar as letras do texto sem vogais."
+  },
+  "option_letter_casing_lower": {
+    "message": "Maiúsculas",
+    "description": "Tornar todas as letras do texto sem vogais minúsculas."
+  },
+  "option_letter_casing_upper": {
+    "message": "Minúsculas",
+    "description": "Tornar todas as letras do texto sem vogais maiúsculas."
+  },
+  "button_disemvowel": {
+    "message": "Remover vogais!",
+    "description": "Remover as vogais do texto que o utilizador escreveu."
+  },
+  "input_user_placeholder": {
+    "message": "Escreva aqui qualquer coisa!",
+    "description": "Texto de exemplo para a área de entrada de texto."
+  },
+  "output_no_vowels_placeholder": {
+    "message": "(Texto sem vogais aparece aqui)",
+    "description": "Texto de exemplo para a área de saída, onde o texto sem vogais aparece."
+  },
+  "output_removed_vowels_placeholder": {
+    "message": "(Vogais removidas aparecem aqui)",
+    "description": "Texto de exemplo para a área de saída, onde as vogais removidas do texto aparecem."
+  },
+  "button_copy_disemvoweled_text": {
+    "message": "Copiar texto sem vogais",
+    "description": "Botão que copia o texto sem vogais."
+  },
+  "button_copy_output_removed_vowels": {
+    "message": "Copiar vogais removidas",
+    "description": "Botão que copia as vogais removidas do texto."
+  }
 }
