@@ -20,9 +20,9 @@ let checkbox_option_remove_spaces;
 let consider_vowel_y = false;
 let remove_spaces = false;
 let resulting_letter_casing = {
-  0: "(Don't change)",
-  1: "Upper case",
-  2: "Lower case"
+  0: browser.i18n.getMessage("option_letter_casing_keep"),
+  1: browser.i18n.getMessage("option_letter_casing_upper"),
+  2: browser.i18n.getMessage("option_letter_casing_lower")
 }
 let chosen_letter_casing = 0;
 // Letter casing dropdown
@@ -98,7 +98,22 @@ window.onload = function() {
   option_letter_casing_upper.textContent = resulting_letter_casing[1];
   option_letter_casing_lower.textContent = resulting_letter_casing[2];
 
+  localise();
   selectLetterCasing(chosen_letter_casing);
+}
+
+function localise() {
+  button_disemvowel.value = browser.i18n.getMessage("button_disemvowel");
+  button_options.value = browser.i18n.getMessage("button_options");
+  input_user.placeholder = browser.i18n.getMessage("input_user_placeholder");
+  output_no_vowels.placeholder = browser.i18n.getMessage("output_no_vowels_placeholder");
+  output_removed_vowels.placeholder = browser.i18n.getMessage("output_removed_vowels_placeholder");
+  button_copy_output_disemvoweled_text.value = browser.i18n.getMessage("button_copy_output_disemvoweled_text");
+  button_copy_output_removed_vowels.value = browser.i18n.getMessage("button_copy_output_removed_vowels");
+  button_open_dropdown_letter_casing.value = browser.i18n.getMessage("button_change_letter_casing");
+  checkbox_option_consider_vowel_y.value = browser.i18n.getMessage("checkbox_option_consider_vowel_y");
+  checkbox_option_remove_spaces.value = browser.i18n.getMessage("checkbox_option_remove_spaces");
+  option_letter_casing_keep.value = browser.i18n.getMessage("option_letter_casing_keep");
 }
 
 // Value can be either 0, 1 or 2
